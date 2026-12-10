@@ -6,7 +6,6 @@
 {"id":"behemoth","title":"Behemoth!","year":null,"runtimeMin":142,"rating":"R"},
 {"id":"billy-joel-tonight","title":"Billy Joel Tonight","year":null,"runtimeMin":138,"rating":"NR"},
 {"id":"birth","title":"Birth","year":null,"runtimeMin":115,"rating":"R"},
-{"id":"bitter-christmas","title":"Bitter Christmas","year":null,"runtimeMin":126,"rating":"R"},
 {"id":"club-kid","title":"Club Kid","year":null,"runtimeMin":137,"rating":"R"},
 {"id":"dress-up-screening-dune-part-three-2026","title":"Dress Up Screening: DUNE: PART THREE","year":2026,"runtimeMin":170,"rating":"PG-13"},
 {"id":"dune-2021","title":"Dune","year":2021,"runtimeMin":170,"rating":"PG-13"},
@@ -50,6 +49,5 @@
 {"id":"the-spiral","title":"The Spiral","year":null,"runtimeMin":130,"rating":"R"},
 {"id":"ufc-335","title":"Ufc 335","year":null,"runtimeMin":195,"rating":"NR"},
 {"id":"video-vortex-mystery-transmission-043","title":"Video Vortex: Mystery Transmission - 043","year":null,"runtimeMin":71,"rating":"NR"},
-{"id":"violent-night-2","title":"Violent Night 2","year":null,"runtimeMin":125,"rating":"R"},
-{"id":"weird-wednesday-thank-god-its-friday-35mm","title":"Weird Wednesday: THANK GOD IT'S FRIDAY (35mm)","year":null,"runtimeMin":104,"rating":"PG"}
+{"id":"violent-night-2","title":"Violent Night 2","year":null,"runtimeMin":125,"rating":"R"}
 ]}
