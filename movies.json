@@ -1,10 +1,10 @@
 {"movies":[
+{"id":"35mm-moonlight-screening-werwulf","title":"35mm: Moonlight Screening: WERWULF","year":null,"runtimeMin":140,"rating":"R"},
 {"id":"70mm-dune-part-three-2026","title":"70mm: DUNE: PART THREE","year":2026,"runtimeMin":165,"rating":"PG-13"},
 {"id":"70mm-dune-part-three-insider-screenings-2026","title":"70mm: DUNE: PART THREE Insider Screenings","year":2026,"runtimeMin":165,"rating":"PG-13"},
 {"id":"avengers-doomsday","title":"Avengers: Doomsday","year":null,"runtimeMin":170,"rating":"PG-13"},
 {"id":"back-to-the-beach","title":"Back to the Beach","year":null,"runtimeMin":107,"rating":"PG-13"},
 {"id":"behemoth","title":"Behemoth!","year":null,"runtimeMin":142,"rating":"R"},
-{"id":"billy-joel-tonight","title":"Billy Joel Tonight","year":null,"runtimeMin":138,"rating":"NR"},
 {"id":"birth","title":"Birth","year":null,"runtimeMin":115,"rating":"R"},
 {"id":"club-kid","title":"Club Kid","year":null,"runtimeMin":137,"rating":"R"},
 {"id":"dress-up-screening-dune-part-three-2026","title":"Dress Up Screening: DUNE: PART THREE","year":2026,"runtimeMin":170,"rating":"PG-13"},
@@ -27,9 +27,11 @@
 {"id":"how-the-grinch-stole-christmas-2000","title":"How the Grinch Stole Christmas","year":2000,"runtimeMin":119,"rating":"PG"},
 {"id":"i-play-rocky","title":"I Play Rocky","year":null,"runtimeMin":143,"rating":"PG-13"},
 {"id":"josephine","title":"Josephine","year":null,"runtimeMin":136,"rating":"R"},
+{"id":"jumanji-open-world-2026","title":"Jumanji: Open World","year":2026,"runtimeMin":136,"rating":"PG-13"},
 {"id":"little-women-2019","title":"Little Women","year":2019,"runtimeMin":155,"rating":"PG"},
 {"id":"minotaur","title":"Minotaur","year":null,"runtimeMin":156,"rating":"NR"},
 {"id":"moulin-rouge-25th-anniversary-2026","title":"MOULIN ROUGE! 25th Anniversary","year":2026,"runtimeMin":153,"rating":"PG-13"},
+{"id":"mr-irrelevant","title":"Mr. Irrelevant","year":null,"runtimeMin":140,"rating":"PG-13"},
 {"id":"national-lampoons-christmas-vacation","title":"National Lampoon'S Christmas Vacation","year":null,"runtimeMin":117,"rating":"PG-13"},
 {"id":"oc-spider-man-brand-new-brand-new-day","title":"Oc: Spider-Man: \"Brand New\" Brand New Day","year":null,"runtimeMin":167,"rating":"PG-13"},
 {"id":"oc-the-hunger-games-sunrise-on-the-reaping","title":"Oc: The Hunger Games: Sunrise on the Reaping","year":null,"runtimeMin":178,"rating":"PG-13"},
@@ -42,11 +44,13 @@
 {"id":"spider-man-brand-new-brand-new-day","title":"Spider-Man: \"Brand New\" Brand New Day","year":null,"runtimeMin":167,"rating":"PG-13"},
 {"id":"terror-tuesday-misery-35mm","title":"Terror Tuesday: MISERY (35mm)","year":null,"runtimeMin":122,"rating":"R"},
 {"id":"the-angry-birds-movie-3","title":"The Angry Birds Movie 3","year":null,"runtimeMin":113,"rating":"PG"},
+{"id":"the-debut","title":"The Debut","year":null,"runtimeMin":120,"rating":"R"},
 {"id":"the-holiday-20th-anniversary","title":"The Holiday 20th Anniversary","year":null,"runtimeMin":150,"rating":"PG-13"},
 {"id":"the-hunger-games-sunrise-on-the-reaping","title":"The Hunger Games: Sunrise on the Reaping","year":null,"runtimeMin":178,"rating":"PG-13"},
 {"id":"the-odyssey","title":"The Odyssey","year":null,"runtimeMin":187,"rating":"R"},
 {"id":"the-spiral","title":"The Spiral","year":null,"runtimeMin":130,"rating":"R"},
 {"id":"ufc-335","title":"Ufc 335","year":null,"runtimeMin":195,"rating":"NR"},
 {"id":"video-vortex-mystery-transmission-043","title":"Video Vortex: Mystery Transmission - 043","year":null,"runtimeMin":71,"rating":"NR"},
-{"id":"violent-night-2","title":"Violent Night 2","year":null,"runtimeMin":125,"rating":"R"}
+{"id":"violent-night-2","title":"Violent Night 2","year":null,"runtimeMin":125,"rating":"R"},
+{"id":"werwulf","title":"Werwulf","year":null,"runtimeMin":140,"rating":"R"}
 ]}
