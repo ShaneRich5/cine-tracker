@@ -2,11 +2,11 @@
  "sources": {
   "alamo": {
    "status": "ok",
-   "lastRunAt": "2026-12-17T23:30:57.950Z",
-   "lastOkAt": "2026-12-17T23:30:57.950Z",
+   "lastRunAt": "2026-12-18T05:00:46.144Z",
+   "lastOkAt": "2026-12-18T05:00:46.144Z",
    "theatersOk": 3,
    "theatersFailed": 0,
-   "showtimes": 1962,
+   "showtimes": 1995,
    "errors": []
   }
  }
