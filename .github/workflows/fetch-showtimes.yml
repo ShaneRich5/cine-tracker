@@ -63,7 +63,7 @@ jobs:
           npm run fetch -- "${args[@]}"
 
       # Raw payloads let us replay a run after fixing a parser.
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always() && hashFiles('raw/**') != ''
         with:
           name: raw-payloads
