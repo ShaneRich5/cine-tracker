@@ -1,6 +1,7 @@
 {"movies":[
 {"id":"35mm-moonlight-screening-werwulf","title":"35mm: Moonlight Screening: WERWULF","year":null,"runtimeMin":140,"rating":"R"},
 {"id":"70mm-dune-part-three-2026","title":"70mm: DUNE: PART THREE","year":2026,"runtimeMin":165,"rating":"PG-13"},
+{"id":"artificial","title":"Artificial","year":null,"runtimeMin":165,"rating":"PG-13"},
 {"id":"avengers-doomsday","title":"Avengers: Doomsday","year":null,"runtimeMin":170,"rating":"PG-13"},
 {"id":"behemoth","title":"Behemoth!","year":null,"runtimeMin":142,"rating":"R"},
 {"id":"best-in-show","title":"Best in Show","year":null,"runtimeMin":105,"rating":"PG-13"},
