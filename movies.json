@@ -29,7 +29,6 @@
 {"id":"stranger-than-heaven","title":"Stranger Than Heaven","year":null,"runtimeMin":150,"rating":"NR"},
 {"id":"streets-of-fire","title":"Streets of Fire","year":null,"runtimeMin":108,"rating":"PG"},
 {"id":"the-angry-birds-movie-3","title":"The Angry Birds Movie 3","year":null,"runtimeMin":113,"rating":"PG"},
-{"id":"the-apartment","title":"The Apartment","year":null,"runtimeMin":140,"rating":"NR"},
 {"id":"the-debut","title":"The Debut","year":null,"runtimeMin":120,"rating":"R"},
 {"id":"the-getaway","title":"The Getaway","year":null,"runtimeMin":138,"rating":"PG"},
 {"id":"the-hunger-games-sunrise-on-the-reaping","title":"The Hunger Games: Sunrise on the Reaping","year":null,"runtimeMin":178,"rating":"PG-13"},
@@ -38,6 +37,5 @@
 {"id":"the-warriors","title":"The Warriors","year":null,"runtimeMin":109,"rating":"R"},
 {"id":"weird-wednesday-35mm-nemesis-1993","title":"Weird Wednesday: 35mm: NEMESIS","year":1993,"runtimeMin":110,"rating":"R"},
 {"id":"werwulf","title":"Werwulf","year":null,"runtimeMin":135,"rating":"R"},
-{"id":"when-harry-met-sally","title":"When Harry Met Sally...","year":null,"runtimeMin":110,"rating":"R"},
-{"id":"youtube-lalisa-fan-encore-party-screenings","title":"YOUTUBE: LALISA Fan Encore Party Screenings","year":null,"runtimeMin":120,"rating":"NR"}
+{"id":"when-harry-met-sally","title":"When Harry Met Sally...","year":null,"runtimeMin":110,"rating":"R"}
 ]}
