@@ -4,6 +4,7 @@
 {"id":"avengers-doomsday","title":"Avengers: Doomsday","year":null,"runtimeMin":170,"rating":"PG-13"},
 {"id":"bad-things-2023","title":"Bad Things","year":2023,"runtimeMin":98,"rating":"NR"},
 {"id":"best-in-show","title":"Best in Show","year":null,"runtimeMin":105,"rating":"PG-13"},
+{"id":"blue-ruin","title":"Blue Ruin","year":null,"runtimeMin":105,"rating":"R"},
 {"id":"bunker","title":"Bunker","year":null,"runtimeMin":133,"rating":"R"},
 {"id":"chronovisor","title":"Chronovisor","year":null,"runtimeMin":110,"rating":"NR"},
 {"id":"club-kid","title":"Club Kid","year":null,"runtimeMin":137,"rating":"R"},
@@ -33,6 +34,8 @@
 {"id":"the-getaway","title":"The Getaway","year":null,"runtimeMin":138,"rating":"PG"},
 {"id":"the-napa-boys","title":"The Napa Boys","year":null,"runtimeMin":107,"rating":"NR"},
 {"id":"the-warriors","title":"The Warriors","year":null,"runtimeMin":109,"rating":"R"},
+{"id":"trespass","title":"Trespass","year":null,"runtimeMin":116,"rating":"R"},
+{"id":"ugly-cry","title":"Ugly Cry","year":null,"runtimeMin":109,"rating":"NR"},
 {"id":"weird-wednesday-35mm-games-1967","title":"Weird Wednesday: 35mm: GAMES","year":1967,"runtimeMin":115,"rating":"NR"},
 {"id":"weird-wednesday-35mm-nemesis-1993","title":"Weird Wednesday: 35mm: NEMESIS","year":1993,"runtimeMin":110,"rating":"R"},
 {"id":"werwulf","title":"Werwulf","year":null,"runtimeMin":135,"rating":"R"}
