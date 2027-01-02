@@ -2,11 +2,11 @@
  "sources": {
   "alamo": {
    "status": "ok",
-   "lastRunAt": "2027-01-01T20:47:05.374Z",
-   "lastOkAt": "2027-01-01T20:47:05.374Z",
+   "lastRunAt": "2027-01-02T01:55:23.202Z",
+   "lastOkAt": "2027-01-02T01:55:23.202Z",
    "theatersOk": 3,
    "theatersFailed": 0,
-   "showtimes": 842,
+   "showtimes": 788,
    "errors": []
   }
  }
